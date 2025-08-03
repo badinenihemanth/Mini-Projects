@@ -1,0 +1,356 @@
+/* Basic Reset and Global Styles */
+body {
+    font-family: 'Georgia', serif; /* Classic, readable serif font for body */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f8f8;
+}
+
+.container {
+    max-width: 800px; /* Optimal width for readability of long-form content */
+    margin: 0 auto; /* Center the container */
+    padding: 20px;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 15px 0;
+    margin-bottom: 30px;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #007bff;
+}
+
+/* Blog Post Styling (Article) */
+.blog-post {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.blog-post h1 {
+    font-family: 'Times New Roman', serif; /* A classic, strong font for title */
+    font-size: 2.8em;
+    color: #2c3e50; /* Darker blue-gray for main title */
+    margin-top: 0;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.post-meta {
+    font-size: 0.9em;
+    color: #666;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.post-meta .author {
+    font-weight: bold;
+    color: #007bff;
+}
+
+.post-meta a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.post-meta a:hover {
+    text-decoration: underline;
+}
+
+/* Post Content */
+.post-content h2 {
+    font-family: 'Helvetica Neue', Arial, sans-serif; /* Clean sans-serif for content headings */
+    font-size: 2em;
+    color: #007bff;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.post-content h3 {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1.5em;
+    color: #0056b3;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.post-content p {
+    margin-bottom: 1.2em;
+    text-align: justify; /* Justify text for a clean block look */
+}
+
+.post-content ul {
+    list-style: disc;
+    margin-left: 25px;
+    margin-bottom: 1.5em;
+}
+
+.post-content ul li {
+    margin-bottom: 0.5em;
+}
+
+.post-content code {
+    background-color: #f0f0f0;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.95em;
+    color: #d63384; /* A pop of color for code */
+}
+
+/* Image Styling */
+.post-image {
+    margin: 30px 0; /* Space above and below image */
+    text-align: center;
+    border: 1px solid #ddd; /* Simple border around the image */
+    padding: 5px; /* Padding inside the border */
+    background-color: #fff;
+}
+
+.post-image img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Remove extra space below image */
+    margin: 0 auto; /* Center image within its container */
+}
+
+.post-image figcaption {
+    font-size: 0.85em;
+    color: #666;
+    margin-top: 10px;
+    padding: 0 10px;
+}
+
+/* Post Footer */
+.post-footer {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #666;
+    text-align: center;
+}
+
+.post-footer a {
+    color: #007bff;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.post-footer a:hover {
+    text-decoration: underline;
+}
+
+.social-share a {
+    display: inline-block;
+    background-color: #f0f0f0;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px;
+    text-decoration: none;
+    color: #555;
+    transition: background-color 0.3s ease;
+}
+
+.social-share a:hover {
+    background-color: #e0e0e0;
+}
+
+/* Comments Section */
+#comments-section {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+#comments-section h2 {
+    font-size: 2em;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.comment {
+    border: 1px solid #eee;
+    background-color: #fcfcfc;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.comment-meta {
+    font-size: 0.85em;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.comment-meta .comment-author {
+    font-weight: bold;
+    color: #007bff;
+}
+
+.comment-content {
+    font-size: 0.95em;
+    color: #444;
+}
+
+/* Comment Form */
+.comment-form-wrapper {
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+    margin-top: 30px;
+}
+
+.comment-form-wrapper h3 {
+    font-size: 1.8em;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: calc(100% - 22px); /* Account for padding and border */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box; /* Include padding and border in width */
+}
+
+.form-group textarea {
+    resize: vertical; /* Allow vertical resizing */
+    min-height: 100px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    background-color: #28a745; /* Green submit button */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* Basic Responsiveness */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .blog-post, #comments-section {
+        padding: 30px 20px;
+    }
+
+    .blog-post h1 {
+        font-size: 2.2em;
+    }
+
+    .post-content h2 {
+        font-size: 1.8em;
+    }
+
+    .post-content h3 {
+        font-size: 1.3em;
+    }
+
+    #comments-section h2 {
+        font-size: 1.8em;
+    }
+}
+
+@media (max-width: 480px) {
+    .blog-post, #comments-section {
+        padding: 20px 15px;
+        margin-bottom: 20px;
+    }
+
+    .blog-post h1 {
+        font-size: 1.8em;
+        text-align: left;
+    }
+
+    .post-content h2, .post-content h3 {
+        text-align: left;
+    }
+
+    .post-meta {
+        text-align: left;
+    }
+
+    header nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Awesome Blog - [Blog Post Title]</title>
+    <link rel="stylesheet" href="Project3.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="blog-post">
+            <header>
+                <h1 style="background-color:white;">Understanding Semantic HTML: Building Better Web Structures</h1>
+                <div class="post-meta">
+                    <p style="color:white">By <span class="author">Jane Doe</span> on <time datetime="2025-07-21">July 21, 2025</time></p>
+                    <p class="category" >Category: <a href="#">Web Development</a></p>
+                </div>
+            </header>
+
+            <section class="post-content">
+                <p>Welcome to this deep dive into Semantic HTML! In the world of web development, simply getting content onto a page isn't enough. To build truly robust, accessible, and SEO-friendly websites, we need to understand and effectively use semantic HTML tags. These tags provide meaning to the content they enclose, rather than just dictating how it looks.</p>
+
+                <figure class="post-image">
+                    <img src="https://techgurudehradun.in/blog/wp-content/uploads/2024/01/html-semantic-layout.jpg" alt="Illustrative image showing semantic HTML tags like header, main, footer">
+                    <figcaption>Figure 1: Visual representation of semantic HTML structure.</figcaption>
+                </figure>
+
+                <h2>Why Semantics Matter</h2>
+                <p>The importance of semantic HTML extends beyond just pleasing developers. It has a significant impact on:</p>
+                <ul>
+                    <li><strong>Accessibility:</strong> Screen readers and other assistive technologies rely on semantic tags to interpret the structure and meaning of a page, making it navigable for users with disabilities.</li>
+                    <li><strong>SEO (Search Engine Optimization):</strong> Search engines use semantic tags to understand the context and hierarchy of your content, which can improve your ranking.</li>
+                    <li><strong>Maintainability:</strong> Code becomes more readable and easier to maintain for other developers (or your future self!).</li>
+                    <li><strong>Future Compatibility:</strong> Semantic structures are more adaptable to future web technologies and styling methods.</li>
+                </ul>
+
+                <h2>Key Semantic Tags You Should Be Using</h2>
+                <p>Let's explore some of the most commonly used and important semantic HTML5 tags:</p>
+
+                <h3><code>&lt;header&gt;</code></h3>
+                <p>The `<header>` element represents introductory content, typically a group of introductory or navigational aids. It can contain headings, a logo, navigation links, etc. A document can have multiple `<header>` elements.</p>
+
+                <h3><code>&lt;nav&gt;</code></h3>
+                <p>The `<nav>` element represents a section of a page that provides navigation links, either to other parts of the current document or to other documents. It's usually placed within a `<header>` but can exist independently for secondary navigation.</p>
+
+                <h3><code>&lt;main&gt;</code></h3>
+                <p>The `<main>` element represents the dominant content of the `<body>` of a document. The main content area consists of content that is unique to that document and does not include sidebars, navigation links, copyright information, or logos. A document must not have more than one `<main>` element.</p>
+
+                <h3><code>&lt;article&gt;</code></h3>
+                <p>The `<article>` element represents a self-contained composition in a document, page, application, or site, which is intended to be independently distributable or reusable. Examples include a forum post, a magazine or newspaper article, or in our case, a blog post.</p>
+
+                <h3><code>&lt;section&gt;</code></h3>
+                <p>The `<section>` element represents a standalone section of a document, which doesn't have a more specific semantic element to represent it. It's often used for grouping related content, and it typically has a heading.</p>
+
+                <h3><code>&lt;aside&gt;</code></h3>
+                <p>The `<aside>` element represents a portion of a document whose content is only indirectly related to the document's main content. Asides are often presented as sidebars or call-out boxes.</p>
+
+                <h3><code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code></h3>
+                <p>The `<figure>` element is used to encapsulate media content such as images, diagrams, code listings, etc., which is referenced from the main flow of the document. The `<figcaption>` element is used to provide a caption or legend for the `<figure>` element.</p>
+
+                <h3><code>&lt;time&gt;</code></h3>
+                <p>The `<time>` element represents a specific period in time. It's particularly useful because its `datetime` attribute provides a machine-readable format of the date/time, which can be useful for search engines or other applications.</p>
+
+                <h3><code>&lt;footer&gt;</code></h3>
+                <p>The `<footer>` element represents a footer for its nearest sectioning content or sectioning root element. A footer typically contains information about the author, copyright data, or links to related documents.</p>
+
+                <h2>Putting It All Together</h2>
+                <p>By consciously choosing the right HTML tag for the job, you're not just creating a visual layout; you're building a meaningful and structured document. This approach makes your web content more robust, easier to understand by both humans and machines, and more resilient to future changes.</p>
+                <p>Start incorporating semantic HTML into your daily coding practices, and you'll quickly see the benefits in terms of accessibility, SEO, and overall code quality.</p>
+            </section>
+
+            <footer class="post-footer">
+                <p>Tags: <a href="#">HTML5</a>, <a href="#">Semantics</a>, <a href="#">WebDev</a>, <a href="#">Accessibility</a></p>
+                <p>Share this article:</p>
+                <div class="social-share">
+                    <a href="#" target="_blank">Facebook</a>
+                    <a href="#" target="_blank">Twitter</a>
+                    <a href="#" target="_blank">LinkedIn</a>
+                </div>
+            </footer>
+        </article>
+
+        <section id="comments-section">
+            <h2>Comments (3)</h2>
+
+            <article class="comment">
+                <div class="comment-meta">
+                    <span class="comment-author">Web Enthusiast</span>
+                    <time datetime="2025-07-21T10:30:00+05:30">July 21, 2025, 10:30 AM</time>
+                </div>
+                <p class="comment-content">Great article! Very clear explanation of semantic HTML. It's so important for modern web development.</p>
+            </article>
+
+            <article class="comment">
+                <div class="comment-meta">
+                    <span class="comment-author">CodeLearner</span>
+                    <time datetime="2025-07-21T11:00:00+05:30">July 21, 2025, 11:00 AM</time>
+                </div>
+                <p class="comment-content">I always struggle with when to use section vs. article. This helped clarify it!</p>
+            </article>
+
+            <article class="comment">
+                <div class="comment-meta">
+                    <span class="comment-author">SEO Guru</span>
+                    <time datetime="2025-07-21T11:45:00+05:30">July 21, 2025, 11:45 AM</time>
+                </div>
+                <p class="comment-content">Absolutely agree on the SEO benefits. Semantic markup gives search engines so much more context.</p>
+            </article>
+
+            <div class="comment-form-wrapper">
+                <h3>Leave a Comment</h3>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="comment-name">Your Name:</label>
+                        <input type="text" id="comment-name" name="comment_name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="comment-email">Your Email (will not be published):</label>
+                        <input type="email" id="comment-email" name="comment_email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="comment-text">Your Comment:</label>
+                        <textarea id="comment-text" name="comment_text" rows="6" required></textarea>
+                    </div>
+                    <button type="submit">Post Comment</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 My Awesome Blog. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+

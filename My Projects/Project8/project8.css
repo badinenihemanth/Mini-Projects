@@ -1,0 +1,167 @@
+/* Basic Reset & Global Styles */
+body {
+    font-family: 'Open Sans', Arial, sans-serif; /* A clean, readable sans-serif font */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4; /* Light gray background */
+}
+
+.container {
+    max-width: 800px; /* Max width for content, common for blog posts */
+    margin: 0 auto; /* Center the container */
+    padding: 0 20px; /* Horizontal padding for smaller screens */
+}
+
+/* Header Styling */
+.site-header {
+    background-color: #2c3e50; /* Dark blue-gray for the header */
+    color: #fff;
+    padding: 40px 0 20px 0; /* Vertical padding, adjusted bottom for nav */
+    text-align: center;
+    margin-bottom: 30px; /* Space below the header */
+}
+
+.site-header h1 {
+    font-size: 3em;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.site-header p {
+    font-size: 1.1em;
+    opacity: 0.9;
+    margin-bottom: 25px; /* Space between tagline and nav */
+}
+
+.site-header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.site-header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.site-header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1em;
+    transition: color 0.3s ease;
+}
+
+.site-header nav ul li a:hover {
+    color: #007bff; /* Highlight on hover */
+}
+
+/* Blog Post Excerpt Styling */
+.blog-posts-list {
+    padding-top: 20px; /* Padding above the first article */
+    padding-bottom: 20px; /* Padding below the last article */
+}
+
+.blog-post-excerpt {
+    background-color: #fff; /* White background for each article */
+    padding: 30px; /* Internal spacing for content */
+    margin-bottom: 25px; /* **Vertical spacing between articles** */
+    border-radius: 8px; /* Slightly rounded corners */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+    border: 1px solid #eee; /* Light border */
+}
+
+.blog-post-excerpt header h2 {
+    font-size: 2em;
+    color: #007bff; /* Blue for article titles */
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.blog-post-excerpt .post-meta {
+    font-size: 0.85em;
+    color: #666;
+    margin-bottom: 20px; /* Space between meta and summary */
+    border-bottom: 1px dashed #eee; /* Light separator */
+    padding-bottom: 10px;
+}
+
+.blog-post-excerpt .post-meta .author {
+    font-weight: bold;
+    color: #333;
+}
+
+.blog-post-excerpt .summary {
+    font-size: 1em;
+    color: #444;
+    margin-bottom: 20px; /* Space between summary and read more link */
+}
+
+.blog-post-excerpt .read-more {
+    display: inline-block; /* Allows padding and margin */
+    background-color: #28a745; /* Green button */
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.blog-post-excerpt .read-more:hover {
+    background-color: #218838;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background-color: #333; /* Dark background for footer */
+    color: #fff;
+    margin-top: 40px; /* Space above footer */
+    font-size: 0.9em;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .site-header h1 {
+        font-size: 2.5em;
+    }
+
+    .blog-post-excerpt {
+        padding: 25px;
+        margin-bottom: 20px;
+    }
+
+    .blog-post-excerpt header h2 {
+        font-size: 1.8em;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .site-header h1 {
+        font-size: 2em;
+    }
+
+    .site-header nav ul li {
+        display: block; /* Stack navigation links vertically */
+        margin: 8px 0;
+    }
+
+    .blog-post-excerpt {
+        padding: 20px;
+        margin-bottom: 15px;
+    }
+
+    .blog-post-excerpt header h2 {
+        font-size: 1.5em;
+    }
+}

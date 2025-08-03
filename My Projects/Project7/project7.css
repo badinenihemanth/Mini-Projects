@@ -1,0 +1,232 @@
+
+/* Basic Reset & Global Styles */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4; /* Light gray background for the page */
+}
+
+.container {
+    max-width: 1000px; /* Max width for content */
+    margin: 0 auto;
+    padding: 0 20px; /* Horizontal padding for smaller screens */
+}
+
+/* Header Styling */
+.site-header {
+    background-color: #007bff; /* Primary blue for header */
+    color: #fff;
+    padding: 60px 0 20px 0; /* Adjusted padding */
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.site-header h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+}
+
+.site-header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.site-header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.site-header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.site-header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.site-header nav ul li a:hover {
+    color: #cceeff; /* Lighter blue on hover */
+}
+
+/* About Sections Styling */
+.about-section {
+    padding: 60px 0; /* Consistent vertical padding for all sections */
+    margin-bottom: 30px; /* Consistent margin between sections */
+    border-radius: 8px; /* Slightly rounded corners */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* Subtle shadow */
+}
+
+.about-section h2 {
+    font-size: 2.8em;
+    color: #0056b3; /* Darker blue for section headings */
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-align: center;
+    border-bottom: 2px solid rgba(0,0,0,0.1); /* Subtle underline */
+    padding-bottom: 15px;
+}
+
+.about-section p {
+    margin-bottom: 1.2em;
+    text-align: justify; /* Justify text for a clean block look */
+}
+
+.about-section ul {
+    list-style: disc;
+    margin-left: 25px;
+    margin-bottom: 1.2em;
+}
+
+.about-section ul li {
+    margin-bottom: 0.5em;
+}
+
+/* Individual Section Backgrounds/Borders for Visual Separation */
+.history-section {
+    background-color: #fff; /* White background */
+    border: 1px solid #e0e0e0;
+}
+
+.mission-section {
+    background-color: #eaf7ff; /* Very light blue background */
+    border: 1px solid #cce7ff;
+}
+
+.team-section {
+    background-color: #fff; /* White background */
+    border: 1px solid #e0e0e0;
+}
+
+/* Team Section Specifics (Flexbox for cards) */
+.team-members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center team member cards */
+    gap: 30px; /* Space between cards */
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.team-member-card {
+    background-color: #fdfdfd;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    width: 250px; /* Fixed width for team member cards */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.team-member-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Circular images */
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #007bff; /* Border around image */
+}
+
+.team-member-card h3 {
+    font-size: 1.5em;
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.team-member-card .role {
+    font-size: 0.95em;
+    color: #007bff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.team-member-card .bio {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 0;
+    text-align: center; /* Center bio text within card */
+}
+
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background-color: #333;
+    color: #fff;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .site-header h1 {
+        font-size: 2.5em;
+    }
+
+    .site-header p {
+        font-size: 1em;
+    }
+
+    .site-header nav ul li {
+        margin: 0 10px;
+    }
+
+    .about-section {
+        padding: 40px 0;
+        margin-bottom: 20px;
+    }
+
+    .about-section h2 {
+        font-size: 2.2em;
+        margin-bottom: 20px;
+    }
+
+    .team-member-card {
+        width: calc(50% - 30px); /* Two columns on tablets */
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .site-header h1 {
+        font-size: 1.8em;
+    }
+
+    .site-header nav ul li {
+        display: block; /* Stack nav links vertically */
+        margin: 8px 0;
+    }
+
+    .about-section {
+        padding: 30px 0;
+    }
+
+    .about-section h2 {
+        font-size: 1.8em;
+        text-align: left; /* Align headings left on small screens */
+    }
+
+    .about-section p, .about-section ul, .about-section ol {
+        text-align: left; /* Align text left */
+    }
+
+    .team-member-card {
+        width: 100%; /* Single column on very small screens */
+        margin-left: 0;
+        margin-right: 0;
+    }
+}

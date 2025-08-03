@@ -1,0 +1,123 @@
+/* Basic Reset & Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f8f8;
+}
+
+.container {
+    max-width: 1200px; /* Wider container for the service cards */
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Styling */
+.site-header {
+    background-color: #007bff; /* Blue background */
+    color: #fff;
+    padding: 60px 0;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.site-header h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+}
+
+.site-header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* Services Container for Layout */
+.services-container {
+    text-align: center; /* Used to center inline-block cards */
+    margin-bottom: 40px;
+}
+
+/* Service Card Styling */
+.service-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin: 15px; /* Space around each card */
+    box-sizing: border-box; /* Include padding and border in width calculation */
+    display: inline-block; /* Crucial for horizontal arrangement */
+    vertical-align: top; /* Align cards to the top if heights differ */
+
+    /* Default (Small Screens - 1 column) */
+    width: calc(100% - 30px); /* Full width minus margins (15px left + 15px right) */
+    text-align: left; /* Reset text alignment inside card */
+}
+
+.service-card h2 {
+    font-size: 2em;
+    color: #0056b3; /* Darker blue for card titles */
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.service-card ul {
+    list-style: disc;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.service-card ul li {
+    margin-bottom: 8px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #28a745; /* Green button */
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-top: 10px; /* Space above button */
+}
+
+.btn:hover {
+    background-color: #218838;
+}
+
+/* Responsive Layout with Media Queries */
+
+/* Medium Screens (Tablets - 1 wider column) */
+@media (min-width: 600px) { /* Adjust breakpoint as needed */
+    .service-card {
+        width: calc(80% - 30px); /* Wider single column, still centered */
+    }
+}
+
+/* Large Screens (Desktops - 2 columns) */
+@media (min-width: 992px) { /* Adjust breakpoint as needed */
+    .service-card {
+        width: calc(50% - 30px); /* Two columns, accounting for margins */
+    }
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background-color: #333;
+    color: #fff;
+    margin-top: 40px;
+    font-size: 0.9em;
+}

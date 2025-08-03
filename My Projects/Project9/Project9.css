@@ -1,0 +1,161 @@
+/* Basic Reset & Global Styles */
+body {
+    font-family: 'Roboto', sans-serif; /* A modern, readable sans-serif font */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f8f8; /* Light background for the page */
+}
+
+.container {
+    max-width: 800px; /* Max width for content */
+    margin: 0 auto; /* Center the container */
+    padding: 0 20px; /* Horizontal padding for smaller screens */
+}
+
+/* Header Styling */
+.site-header {
+    background-color: #1a73e8; /* Google Blue inspired color */
+    color: #fff;
+    padding: 50px 0;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.site-header h1 {
+    font-size: 3.2em;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.site-header p {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+/* FAQ Section Styling */
+.faq-section {
+    padding-bottom: 40px; /* Padding at the bottom of the section */
+}
+
+.faq-section h2 {
+    font-size: 2.5em;
+    color: #1a73e8; /* Matching header blue */
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #e0e0e0; /* Subtle underline */
+    padding-bottom: 15px;
+}
+
+.faq-list {
+    list-style: none; /* Remove default list bullets */
+    padding: 0;
+    margin: 0;
+}
+
+.faq-item {
+    background-color: #fff; /* White background for each FAQ item */
+    border: 1px solid #e0e0e0; /* Light border */
+    border-radius: 8px;
+    margin-bottom: 20px; /* Space between FAQ items */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05); /* Subtle shadow */
+    overflow: hidden; /* Ensures internal elements respect border-radius */
+}
+
+/* Visually Distinguishing Question and Answer */
+.faq-question {
+    font-size: 1.35em;
+    font-weight: bold;
+    color: #3f51b5; /* A darker, distinct blue for questions */
+    padding: 20px 25px; /* Padding inside the question area */
+    margin: 0; /* Remove default heading margins */
+    background-color: #f5f5f5; /* Light gray background for the question area */
+    border-bottom: 1px solid #e0e0e0; /* Separator line below question */
+    cursor: pointer; /* Indicate it's clickable (if interactive JS was added) */
+    transition: background-color 0.2s ease;
+}
+
+.faq-question:hover {
+    background-color: #eeeeee; /* Slightly darker hover effect */
+}
+
+.faq-answer {
+    padding: 20px 25px; /* Padding inside the answer area */
+    color: #555; /* Slightly muted color for answers */
+    font-size: 1em;
+}
+
+.faq-answer p {
+    margin-top: 0; /* Remove top margin for first paragraph in answer */
+    margin-bottom: 1em; /* Space between paragraphs in answer */
+}
+
+.faq-answer p:last-child {
+    margin-bottom: 0; /* No bottom margin for the last paragraph */
+}
+
+.faq-answer a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.faq-answer a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background-color: #333;
+    color: #fff;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .site-header h1 {
+        font-size: 2.5em;
+    }
+
+    .faq-section h2 {
+        font-size: 2em;
+        margin-bottom: 30px;
+    }
+
+    .faq-question {
+        font-size: 1.2em;
+        padding: 18px 20px;
+    }
+
+    .faq-answer {
+        padding: 18px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .site-header h1 {
+        font-size: 2em;
+    }
+
+    .faq-section h2 {
+        font-size: 1.8em;
+        text-align: left; /* Align to left on very small screens */
+    }
+
+    .faq-question {
+        font-size: 1.1em;
+        padding: 15px 18px;
+    }
+
+    .faq-answer {
+        padding: 15px 18px;
+    }
+}
